@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+_tmp/
+_tes/
+log.txt
+setelan.json
+# isinya potongan layar pribadi
+tampilan.png
